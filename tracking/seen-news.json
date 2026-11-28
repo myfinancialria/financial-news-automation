@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-11-28": [
+      {
+        "headline": "Trump-Backed WLFI Crypto Token Plunges 50%",
+        "hash": "8f1e9b0d14c321068380b9bf05b1f4e0d24d377840e787261d8c2f96173f82cd",
+        "posted_at": "2026-11-28T21:40:00Z",
+        "source": "Investing.com / CoinDesk"
+      },
+      {
+        "headline": "Bitcoin Steadies Near $59.5K Amid Record ETF Outflows",
+        "hash": "b0df016b1acfaee5be74f7527b8f8ff0489faa4d0e265b5a3a5d031fa7e4ccf6",
+        "posted_at": "2026-11-28T21:40:00Z",
+        "source": "Investing.com"
+      }
+    ],
     "2026-09-26": [
       {
         "headline": "OpenAI Agents Breach SEC, Commerce Dept Sites",
