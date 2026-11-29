@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-11-29": [
+      {
+        "headline": "Houthi Strikes Hit Saudi Airport, Oil Refinery",
+        "hash": "6d993a1699caa78c469533024a26bf6b60b460948c674a1d819a1e0ab70eb16b",
+        "posted_at": "2026-11-29T00:43:05Z",
+        "source": "Reuters / Investing.com"
+      },
+      {
+        "headline": "Copper Selloff Nears Fair Value, Strategist Says",
+        "hash": "2da92aa7ee9eedb64440e8f450beb4c5d726ba74b866ed6a0b59edb2ca68148b",
+        "posted_at": "2026-11-29T00:43:05Z",
+        "source": "Investing.com"
+      }
+    ],
     "2026-11-28": [
       {
         "headline": "Trump-Backed WLFI Crypto Token Plunges 50%",
