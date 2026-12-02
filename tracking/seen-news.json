@@ -1,6 +1,21 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-02": [
+      {
+        "headline": "Chip Stocks Surge on Trump Nvidia Stake Report",
+        "hash": "76da46933694a21aa1ec459a8b03ab8ee6771a0c8aafcccce62a2629e9bfb9f8",
+        "posted_at": "2026-12-02T00:40:00Z",
+        "source": "Yahoo Finance / Semafor",
+        "note": "Follow-on to 2026-12-01 'Trump Serious About Nvidia Stake' headline: Intel +6%, AMD +8%, GlobalFoundries gain as rally broadens overnight"
+      },
+      {
+        "headline": "Nvidia CFO Says Growth 'Intact' as Huang Denies Spy Leak",
+        "hash": "7c4735718bfcfc504f10dc1255870ad7e425c5a7f7c8541140ff21ad5f6f5709",
+        "posted_at": "2026-12-02T00:40:00Z",
+        "source": "Reuters / The Standard (HK)"
+      }
+    ],
     "2026-11-29": [
       {
         "headline": "Houthi Strikes Hit Saudi Airport, Oil Refinery",
