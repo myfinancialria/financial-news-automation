@@ -1255,6 +1255,19 @@
         "hash": "b373a7acff18f76c620f0f513f31a3973dd80f59cb3f465450e7d5ef51e1e454",
         "posted_at": "2026-12-03T12:41:00Z",
         "source": "SiTime Corporation / TheStreet Pro"
+      },
+      {
+        "headline": "Huang Grilled by Senate as Nvidia Slides 3%",
+        "posted_at": "2026-12-03T15:41:00Z",
+        "source": "CNBC",
+        "note": "Update to earlier 'Huang Tells Senate Chips May Have Reached China': hearing now live, NVDA -3%/-20% YTD, Warren floats breakup, A800 chips found in Chinese satellite sold to Iran",
+        "hash": "2079bf5135b84dfcd30a5236dacf4c0087bacec2a3417482ef8a31293723bf48"
+      },
+      {
+        "headline": "Bitcoin Crashes 11% on AI Encryption Fears",
+        "posted_at": "2026-12-03T15:41:00Z",
+        "source": "CNBC",
+        "hash": "a7cf120889275916844b7bdb20e8f17f3edb819bc3625b44221cdcbdaa795e90"
       }
     ]
   }
