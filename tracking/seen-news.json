@@ -1268,6 +1268,19 @@
         "posted_at": "2026-12-03T15:41:00Z",
         "source": "CNBC",
         "hash": "a7cf120889275916844b7bdb20e8f17f3edb819bc3625b44221cdcbdaa795e90"
+      },
+      {
+        "headline": "Tesla, SpaceX Near Historic $3.6T Merger Deal",
+        "hash": "2efadc08aaf4e01b63f6f16177dfe3bbc64364817f7c0f148c952e8925f99424",
+        "posted_at": "2026-12-03T18:41:00Z",
+        "source": "CNBC"
+      },
+      {
+        "headline": "Bitcoin Crashes to 2-Year Low Below $51K",
+        "hash": "12bfb25d7bdc46e9446b1801fe86266a430e58c17275ee93d67a784b8d54fcfa",
+        "posted_at": "2026-12-03T18:41:00Z",
+        "source": "Yahoo Finance / CNBC",
+        "note": "Update to earlier 'Bitcoin Crashes 11% on AI Encryption Fears': selloff deepens to a fresh two-year low near $51,938, crypto market cap losses widen to ~$170B, cybersecurity stocks (PANW, CRWD) extend gains"
       }
     ]
   }
