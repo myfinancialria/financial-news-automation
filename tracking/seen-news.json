@@ -1216,6 +1216,20 @@
         "hash": "be4e00ba50c312a82eaa429c240dc566f8babbf68b7a1af2e1f7017df9a96ad5",
         "posted_at": "2026-12-03T03:40:00Z",
         "source": "CNBC"
+      },
+      {
+        "headline": "Huang Tells Senate Chips May Have Reached China",
+        "hash": "ad0b1940d8326d7c5d3423fb877eb28c274dfbb88dddacfbbd379f8210398288",
+        "posted_at": "2026-12-03T06:40:00Z",
+        "source": "CNBC / CBS News",
+        "note": "Update to 00:40Z 'Nvidia Drops $119B Ahead of Huang's Senate Test': prepared testimony released ahead of 10am ET hearing, Huang now admits possible chip diversion, announces Fleet Intelligence smuggling-detection tool and new oversight committee"
+      },
+      {
+        "headline": "Brent Crude Slips to $94.72 Despite Hormuz Attacks",
+        "hash": "ede39748c3fee97d8e38295b5eab262ebb12517201936e35161f4eeeea778356",
+        "posted_at": "2026-12-03T06:40:00Z",
+        "source": "Reuters / Business Recorder",
+        "note": "Update to 00:40Z 'Oil Rally Extends, Brent Nears $96 on Hormuz Crisis': rally reverses as Thursday price eases despite continued tanker attacks, on bearish Q4 supply-surplus signals"
       }
     ]
   }
