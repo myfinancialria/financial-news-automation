@@ -90,7 +90,7 @@
         "hash": "80ca5c384a4d71b25e51ba45d36d9ff7314912e6bb5990092e06e8b5f77a71c8",
         "posted_at": "2026-12-02T21:41:00Z",
         "source": "The Wall Street Journal (via Yahoo Finance / Fool.com)",
-        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged \u2014 deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
+        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged — deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
       }
     ],
     "2026-11-29": [
@@ -1387,6 +1387,20 @@
         "hash": "b7c9e097657f3a9dbde0229a4698ac566ff83ade9079190b82067e9760ec5b9c",
         "posted_at": "2026-12-04T18:40:00Z",
         "source": "Core & Main, Inc. (SEC 8-K press release)"
+      },
+      {
+        "headline": "Stocks Close Sharply Lower as AI Selloff Deepens",
+        "hash": "b096a038f9a459a79cd4d692687357db4377eb6984500dc1ae40af7ae657f438",
+        "posted_at": "2026-12-04T21:40:00Z",
+        "source": "Yahoo Finance",
+        "note": "Update to today's AI-selloff coverage: confirmed official close (S&P -1.47% to 7,297.07, Dow -0.77% to 50,760.79, Nasdaq -2.37% to 24,186.78) and the specific OpenAI revenue figure cited as trigger"
+      },
+      {
+        "headline": "Bitcoin Crashes Below $48,000, Lowest in Two Years",
+        "hash": "55216542ec0b6ef7749960db91dc2c85fd96ab2ab1db44af853996ba1f303c03",
+        "posted_at": "2026-12-04T21:40:00Z",
+        "source": "Yahoo Finance",
+        "note": "Update to earlier \"Bitcoin Crashes 12% to 2-Year Low at $51.5K\" headline: price fell further to ~$48K, confirmed down ~60% from Oct 2025 all-time high"
       }
     ]
   }
