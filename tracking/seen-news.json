@@ -1296,6 +1296,22 @@
         "source": "Zacks Equity Research / Yahoo Finance",
         "note": "First official closing-bell recap of the day (prior slots only had futures/premarket data): Dow +0.6% to 51,257.32, S&P -0.04% to 7,401.26, Nasdaq -0.5% to 24,689.01, VIX -4.6%"
       }
+    ],
+    "2026-12-04": [
+      {
+        "headline": "Warren Moves to Refer Nvidia's Huang to DOJ",
+        "source": "TechCrunch / Yahoo Finance",
+        "posted_at": "2026-12-04T00:40:00Z",
+        "note": "Update to 2026-12-03 'Huang Tells Senate Chips May Have Reached China' / 'Huang Grilled by Senate as Nvidia Slides 3%': Huang's on-record admission plus Warren's felony accusation and DOJ-referral threat",
+        "hash": "8281c129d1dd63d54165b1021c93ccc28c449e8150dea7af6ebc348d1c1fa3cf"
+      },
+      {
+        "headline": "Tesla Chair: No SpaceX Merger Deal Yet",
+        "source": "CNBC / TechCrunch",
+        "posted_at": "2026-12-04T00:40:00Z",
+        "note": "Update to 2026-12-03 'Tesla, SpaceX Near Historic $3.6T Merger Deal': board chair Robyn Denholm clarified no agreement has been reached",
+        "hash": "5348a3caa71fdf49cd401014e9b23e36d9c3edefa09800ac93f5925700f721d2"
+      }
     ]
   }
 }
