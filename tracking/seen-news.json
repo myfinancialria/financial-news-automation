@@ -1324,6 +1324,18 @@
         "posted_at": "2026-12-04T03:40:00Z",
         "note": "Related to earlier Bitcoin-encryption-fear coverage: new angle is MSCI Asia-Pac ex-Japan hitting a 3-week high and Kospi +2.7%, plus a new catalyst (NSA/tech-firm cryptography warning) and new BTC price ($52,358)",
         "hash": "227c120ab8e99937583fb2df731b03146e333e8c66a3e5bffca89e6e4aa96319"
+      },
+      {
+        "headline": "Moody's Downgrades Nike Debt Rating to A3",
+        "hash": "9c9e525cd47e586e65273953226c0714179404e007b40182036b9fb3b846460e",
+        "posted_at": "2026-12-04T06:43:00Z",
+        "source": "CNBC"
+      },
+      {
+        "headline": "RBI Surprises With 50bp Hike to 6%",
+        "hash": "dc3b8c3e3e6c1354eefbfc239d2f27829a65ce1b49747a146d17dd16486c4778",
+        "posted_at": "2026-12-04T06:43:00Z",
+        "source": "CNBC (RBI policy announcement)"
       }
     ]
   }
