@@ -1349,6 +1349,19 @@
         "hash": "281fa14159403959b15332f77826f26fcbd46bcfc3d73d9a236a30a00f2879e8",
         "posted_at": "2026-12-04T09:40:00Z",
         "source": "Reuters (via Investing.com)"
+      },
+      {
+        "headline": "Bitcoin Crashes 12% to 2-Year Low at $51.5K",
+        "hash": "cd420afb9d8e90fb06838545858cb44223b2dcc0a313b19c69f29333d0e10b18",
+        "posted_at": "2026-12-04T12:40:00Z",
+        "source": "BitcoinWorld / FinFly",
+        "note": "Update to earlier AI Selloff Deepens / Bitcoin Nears $50K headline: decline deepened from ~4% to a full 12% one-day drop, confirmed two-year low, fresh whale-selling data (40K BTC)"
+      },
+      {
+        "headline": "Fed's Waller Flags Possible 50bp December Hike",
+        "hash": "655fdbb31950be2d31f5267916708799f78383100c75a0e788b8357bc0a897fa",
+        "posted_at": "2026-12-04T12:40:00Z",
+        "source": "TipRanks / CNBC"
       }
     ]
   }
