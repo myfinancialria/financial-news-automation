@@ -1311,6 +1311,19 @@
         "posted_at": "2026-12-04T00:40:00Z",
         "note": "Update to 2026-12-03 'Tesla, SpaceX Near Historic $3.6T Merger Deal': board chair Robyn Denholm clarified no agreement has been reached",
         "hash": "5348a3caa71fdf49cd401014e9b23e36d9c3edefa09800ac93f5925700f721d2"
+      },
+      {
+        "headline": "OpenAI Misses Q4 Revenue Target, Rattles AI Stocks",
+        "source": "The Wall Street Journal (via Investing.com)",
+        "posted_at": "2026-12-04T03:40:00Z",
+        "hash": "416547a718ec8394cdc34464d4955fc559d9face6978e36c3cc8eb3a35c94bc9"
+      },
+      {
+        "headline": "Asian Stocks Hit 3-Week High on Tech Rally",
+        "source": "Reuters (via Yahoo Finance)",
+        "posted_at": "2026-12-04T03:40:00Z",
+        "note": "Related to earlier Bitcoin-encryption-fear coverage: new angle is MSCI Asia-Pac ex-Japan hitting a 3-week high and Kospi +2.7%, plus a new catalyst (NSA/tech-firm cryptography warning) and new BTC price ($52,358)",
+        "hash": "227c120ab8e99937583fb2df731b03146e333e8c66a3e5bffca89e6e4aa96319"
       }
     ]
   }
