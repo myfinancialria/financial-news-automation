@@ -1336,6 +1336,19 @@
         "hash": "dc3b8c3e3e6c1354eefbfc239d2f27829a65ce1b49747a146d17dd16486c4778",
         "posted_at": "2026-12-04T06:43:00Z",
         "source": "CNBC (RBI policy announcement)"
+      },
+      {
+        "headline": "AI Selloff Deepens, Bitcoin Nears $50K Before Jobs Data",
+        "hash": "929b047f53d26f940a44989b68033a9ac9e55dea23756fa98a940935c1aa7d98",
+        "posted_at": "2026-12-04T09:40:00Z",
+        "source": "Yahoo Finance / The Wall Street Journal",
+        "note": "Builds on today earlier OpenAI-miss headline: premarket selloff deepened (Nvidia -4%, AMD -6%), bitcoin slid toward $50K, delayed Nov jobs report now imminent"
+      },
+      {
+        "headline": "Swiss Re, ASML Slide as Europe Markets Dip",
+        "hash": "281fa14159403959b15332f77826f26fcbd46bcfc3d73d9a236a30a00f2879e8",
+        "posted_at": "2026-12-04T09:40:00Z",
+        "source": "Reuters (via Investing.com)"
       }
     ]
   }
