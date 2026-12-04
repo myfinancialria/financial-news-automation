@@ -1362,6 +1362,19 @@
         "hash": "655fdbb31950be2d31f5267916708799f78383100c75a0e788b8357bc0a897fa",
         "posted_at": "2026-12-04T12:40:00Z",
         "source": "TipRanks / CNBC"
+      },
+      {
+        "headline": "November Payrolls Unexpectedly Fall by 6,000",
+        "hash": "e2450e1d37b2d897c7d8abeeb5ebaed21181f722e9fbeb2126b2a585e915b7a7",
+        "posted_at": "2026-12-04T15:40:00Z",
+        "source": "CNBC"
+      },
+      {
+        "headline": "Chip Stocks Plunge as AI Doubts Mount",
+        "hash": "e695ef7c53b12122a9034fee3409142c7df312fac48008c94d95ff97a57cc750",
+        "posted_at": "2026-12-04T15:40:00Z",
+        "source": "24/7 Wall St. / Reuters",
+        "note": "Update to earlier AI-selloff/bitcoin-crash coverage: confirms OpenAI revenue-miss report as trigger with specific chip-stock declines (Nvidia, AMD, Broadcom each ~9%)"
       }
     ]
   }
