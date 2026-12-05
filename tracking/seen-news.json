@@ -90,7 +90,7 @@
         "hash": "80ca5c384a4d71b25e51ba45d36d9ff7314912e6bb5990092e06e8b5f77a71c8",
         "posted_at": "2026-12-02T21:41:00Z",
         "source": "The Wall Street Journal (via Yahoo Finance / Fool.com)",
-        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged \u2014 deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
+        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged — deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
       }
     ],
     "2026-11-29": [
@@ -1442,6 +1442,19 @@
         "hash": "6eb37b2d523ab433079e04e71c5a3ec8acc6e24fe8e914e077f67c22164c8555",
         "posted_at": "2026-12-05T06:40:00Z",
         "source": "WSJ (via Investing.com)"
+      },
+      {
+        "headline": "Trump Media Wires $25M to Cover Bitcoin Margin Call",
+        "hash": "16150cdda21b4961519a8d810651b6dcbb39be57756c6cb8828869ad27ca669c",
+        "posted_at": "2026-12-05T09:40:00Z",
+        "source": "Reuters / The Block / CoinDesk"
+      },
+      {
+        "headline": "Crypto Margin Calls Spread as Bitcoin Crash Deepens",
+        "hash": "aed11d9f41cf5f247bb492d6c8985b9fd87dc105581fe7b7b3343aa5e19049dc",
+        "posted_at": "2026-12-05T09:40:00Z",
+        "source": "CoinDesk",
+        "note": "Update to earlier 2026-12-05 \"Bitcoin Crashes 17% to $43K on Quantum Fears\": the selloff has now triggered a wave of institutional margin calls across crypto lenders, including Trump Media"
       }
     ]
   }
