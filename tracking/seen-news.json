@@ -90,7 +90,7 @@
         "hash": "80ca5c384a4d71b25e51ba45d36d9ff7314912e6bb5990092e06e8b5f77a71c8",
         "posted_at": "2026-12-02T21:41:00Z",
         "source": "The Wall Street Journal (via Yahoo Finance / Fool.com)",
-        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged — deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
+        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged \u2014 deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
       }
     ],
     "2026-11-29": [
@@ -1455,6 +1455,20 @@
         "posted_at": "2026-12-05T09:40:00Z",
         "source": "CoinDesk",
         "note": "Update to earlier 2026-12-05 \"Bitcoin Crashes 17% to $43K on Quantum Fears\": the selloff has now triggered a wave of institutional margin calls across crypto lenders, including Trump Media"
+      },
+      {
+        "headline": "Nvidia Erases Huang Rally as Exit Odds Hit 40%",
+        "hash": "e6d5c2efe5269f7d3c9163183bcf8e1f99d999eb958b022afa8769becd6819d7",
+        "posted_at": "2026-12-05T12:40:00Z",
+        "source": "Yahoo Finance",
+        "note": "Update to earlier Huang Transcript / congressional testimony coverage: stock now erasing most of the post-reinstatement rally as Polymarket exit odds hit 40%"
+      },
+      {
+        "headline": "OpenAI Quantum Rumor Sparks Bitcoin Crash Below $42K",
+        "hash": "66711b05f3a4dcb5490239bc1988beee6a82c2dff483c1e5a27024a78c70a9e4",
+        "posted_at": "2026-12-05T12:40:00Z",
+        "source": "Yahoo Finance",
+        "note": "Update to earlier Bitcoin crash/margin-call coverage: identifies the specific catalyst as an unverified OpenAI P=BQP rumor, which OpenAI has denied"
       }
     ]
   }
