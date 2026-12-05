@@ -1495,6 +1495,19 @@
         "posted_at": "2026-12-05T18:40:00Z",
         "source": "SEC EDGAR (Form NT 10-Q) / NBC News",
         "note": "Update to earlier 2026-12-05 \"Nvidia Delays 10-Q Over Export Control Probe\" (12:40 AM UTC slot): SEC filing text now public, naming Ajay Puri and specifying the exact Code of Conduct and tone-at-the-top control failures."
+      },
+      {
+        "headline": "Bitcoin Liquidations Cool 87% as BTC Holds Near $41K",
+        "hash": "3171a251b4771585ae0759d67e180ee4fb897cc0ef27ab95cdafd5d600e4123e",
+        "posted_at": "2026-12-05T21:45:00Z",
+        "source": "News.Bitcoin.com / CoinGlass",
+        "note": "Update to earlier 'Bitcoin Crash Deepens to $40.8K, 2-Day Losses Top $7B' (6:40 PM UTC slot): liquidation velocity down ~87% hour-over-hour from Friday's peak, first sign of stabilization near multi-year lows."
+      },
+      {
+        "headline": "Saylor's Strategy Sits $23B Underwater on Bitcoin",
+        "hash": "26ca6b0fadea65cd537472c779c8f6b70c1b24be8c5b761883c3304dc09eddea",
+        "posted_at": "2026-12-05T21:45:00Z",
+        "source": "Yahoo Finance"
       }
     ]
   }
