@@ -1481,6 +1481,20 @@
         "hash": "db9f2ac709b6b57abc31dc1f3022fd3c58255e4ce6f4b7692d5e7bce0de514c8",
         "posted_at": "2026-12-05T15:40:00Z",
         "source": "The Crypto Times"
+      },
+      {
+        "headline": "Bitcoin Crash Deepens to $40.8K, 2-Day Losses Top $7B",
+        "hash": "ab415350709e7821c2d4cc3c42eb9de0fbcc0e1b13f951405df2f6214fd0a740",
+        "posted_at": "2026-12-05T18:40:00Z",
+        "source": "Reuters (via PiQ Markets) / Gokhshtein Media",
+        "note": "Update to earlier 2026-12-05 \"Bitcoin Sinks to $41K as Crypto Sheds $1.7T\" (3:40 PM UTC slot): fresh intraday low near $40,782 and confirmed 2-day cumulative liquidation total above $7 billion."
+      },
+      {
+        "headline": "Nvidia SEC Filing Cites Failure to Disclose Ties",
+        "hash": "4e34c4f4d1b34991b39641bf519ec8b98c1f44e6478df750c1eb92b9045d8e3f",
+        "posted_at": "2026-12-05T18:40:00Z",
+        "source": "SEC EDGAR (Form NT 10-Q) / NBC News",
+        "note": "Update to earlier 2026-12-05 \"Nvidia Delays 10-Q Over Export Control Probe\" (12:40 AM UTC slot): SEC filing text now public, naming Ajay Puri and specifying the exact Code of Conduct and tone-at-the-top control failures."
       }
     ]
   }
