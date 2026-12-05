@@ -1469,6 +1469,18 @@
         "posted_at": "2026-12-05T12:40:00Z",
         "source": "Yahoo Finance",
         "note": "Update to earlier Bitcoin crash/margin-call coverage: identifies the specific catalyst as an unverified OpenAI P=BQP rumor, which OpenAI has denied"
+      },
+      {
+        "headline": "Bitcoin Sinks to $41K as Crypto Sheds $1.7T",
+        "hash": "40e03a25ae5b4550b64381424acd38ba19d9bfa10e9761dbca92f0dbc9473853",
+        "posted_at": "2026-12-05T15:40:00Z",
+        "source": "CryptoTimes / Reuters (via PiQ Markets)"
+      },
+      {
+        "headline": "Solana Crashes 17% as Bitcoin Rout Spreads",
+        "hash": "db9f2ac709b6b57abc31dc1f3022fd3c58255e4ce6f4b7692d5e7bce0de514c8",
+        "posted_at": "2026-12-05T15:40:00Z",
+        "source": "The Crypto Times"
       }
     ]
   }
