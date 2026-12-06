@@ -1509,6 +1509,22 @@
         "posted_at": "2026-12-05T21:45:00Z",
         "source": "Yahoo Finance"
       }
+    ],
+    "2026-12-06": [
+      {
+        "headline": "Standard Chartered Slashes Bitcoin Target to $60K",
+        "hash": "473e1f9ee23c0d8531209e1e0a46b341dd87d929933e11e7a1bb0ada457a9323",
+        "posted_at": "2026-12-06T00:40:00Z",
+        "source": "Investing.com",
+        "note": "Update to 2026-12-05 Saylor/Strategy headline: Standard Chartered cut its BTC price targets and Metaplanet loosened its no-sell treasury policy, marking institutional capitulation"
+      },
+      {
+        "headline": "Trump Media Bitcoin Loans Face Mounting Strain",
+        "hash": "139308b92661575be7e4f3b51d9a0009759a3dc698af1d9729c5c9044e01a864",
+        "posted_at": "2026-12-06T00:40:00Z",
+        "source": "Reuters / 24/7 Wall St. (via Yahoo Finance)",
+        "note": "Update to 2026-12-05 \"Trump Media Wires $25M to Cover Bitcoin Margin Call\": full $450M loan structure and LTV/liquidation terms now detailed as BTC slide pushes both loans closer to forced-sale thresholds"
+      }
     ]
   }
 }
