@@ -1608,6 +1608,20 @@
         "posted_at": "2026-12-06T18:40:00Z",
         "source": "The Block",
         "note": "New headline \u2014 Ethereum Foundation discloses BN254 zero-knowledge cryptography is breakable by modern computers, urging withdrawal of ~$444M held in Tornado Cash pools; distinct from the general AI/quantum encryption-fear coverage earlier today"
+      },
+      {
+        "headline": "NSA Weighs Clearance Rules for AI Cryptography Work",
+        "hash": "cb2c2dd68f5f88424bddce819c211d2059c1862041be24d0c68c42f51182c09b",
+        "posted_at": "2026-12-06T21:40:00Z",
+        "source": "Reuters (via Investing.com)",
+        "note": "Update to earlier 'Anthropic, OpenAI Say Encryption Flaws Aren't Immediate Threat' (6:40 AM UTC slot) and the Ethereum Foundation/Tornado Cash warning (6:40 PM UTC slot) \u2014 new development: NSA reportedly weighing formal, enforceable restrictions (security clearances, first-look rights) on AI labs' cryptography research itself"
+      },
+      {
+        "headline": "Broadcom's $115B AI Bet Faces Dec. 9 Reckoning",
+        "hash": "e1b0676ebefa387ec0265904075f7800912c9bbc21d23f2e02a6bf34c623d15f",
+        "posted_at": "2026-12-06T21:40:00Z",
+        "source": "TheStreet / Simply Wall St / Yahoo Finance",
+        "note": "New headline \u2014 first dedicated coverage of Broadcom in this week's AI-selloff narrative; ties the OpenAI revenue-miss fallout to a concrete upcoming catalyst, Broadcom's Dec. 9 earnings"
       }
     ]
   }
