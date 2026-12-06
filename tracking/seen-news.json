@@ -90,7 +90,7 @@
         "hash": "80ca5c384a4d71b25e51ba45d36d9ff7314912e6bb5990092e06e8b5f77a71c8",
         "posted_at": "2026-12-02T21:41:00Z",
         "source": "The Wall Street Journal (via Yahoo Finance / Fool.com)",
-        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged — deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
+        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged \u2014 deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
       }
     ],
     "2026-11-29": [
@@ -1580,6 +1580,20 @@
         "posted_at": "2026-12-06T12:40:00Z",
         "source": "Investing.com",
         "note": "Update to 2026-12-05 'Saylor's Strategy Sits $23B Underwater on Bitcoin': unrealized loss widens to $26.8B, MSTR hits a 34-month low, mining revenue per terahash falls below 2 cents for the first time"
+      },
+      {
+        "headline": "Fed Rate-Hike Odds Top 90% Ahead of Dec. 9",
+        "hash": "e392a7cfd0db551186bc7adf2e94ef9f51f72897e3cd8f146ce5935f3cbec65c",
+        "posted_at": "2026-12-06T15:40:00Z",
+        "source": "Reuters (via Kitco) / CME FedWatch",
+        "note": "New headline \u2014 first dedicated coverage of the Dec 8-9 FOMC decision itself; hike odds climbed above 90%, with a 50bp move a live minority bet."
+      },
+      {
+        "headline": "Crypto Liquidations Top $5B, Rank Among Largest Ever",
+        "hash": "247ea168ba8a5b726970fc403280bcdfcc2ea13fb81a2aa454d89a6c4d84bfe3",
+        "posted_at": "2026-12-06T15:40:00Z",
+        "source": "Bitcoinist (via DigestWire) / CoinOTAG",
+        "note": "Update to earlier '$3.9B Liquidated' / '$3.5-3.9B' figures \u2014 cumulative total since Dec 1 grew to $5.32B across four exchanges; $2.81B single-day tally ranks among the ten largest liquidation events ever."
       }
     ]
   }
