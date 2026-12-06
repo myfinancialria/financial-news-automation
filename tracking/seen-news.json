@@ -90,7 +90,7 @@
         "hash": "80ca5c384a4d71b25e51ba45d36d9ff7314912e6bb5990092e06e8b5f77a71c8",
         "posted_at": "2026-12-02T21:41:00Z",
         "source": "The Wall Street Journal (via Yahoo Finance / Fool.com)",
-        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged — deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
+        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged \u2014 deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
       }
     ],
     "2026-11-29": [
@@ -1538,6 +1538,20 @@
         "posted_at": "2026-12-06T03:40:00Z",
         "source": "The Deep Dive / Reuters / Cointelegraph",
         "note": "Update to 2026-12-06 'Trump Media's $450M Bitcoin Loans Face Mounting Strain': specific contract terms show the lender can seize more bitcoin without a margin-call cure period past 87% LTV, and bitcoin's further ~19% slide since disclosure pushes the loan deep into that zone"
+      },
+      {
+        "headline": "Anthropic, OpenAI Say Encryption Flaws Aren't Immediate Threat",
+        "hash": "d9cf77e758dda2c4098456e25fbf7e16d5e824a9c35cea4c42f9977da973aeca",
+        "posted_at": "2026-12-06T06:40:00Z",
+        "source": "TechCrunch / Axios / Bitcoin Magazine",
+        "note": "New headline updating the quantum-fear narrative behind this week's bitcoin crash: Anthropic and OpenAI publicly pushed back on the severity of their own cryptographic findings"
+      },
+      {
+        "headline": "Cybersecurity Stocks, Gold Surge on Quantum Fears",
+        "hash": "747a28d96f056d7370da035a9c2a3323bc04b8f2dcdbc80e07bea61df1d3d6a0",
+        "posted_at": "2026-12-06T06:40:00Z",
+        "source": "Cointelegraph / nai500 / TimesLIVE",
+        "note": "New headline: distinct sector-rotation angle (cybersecurity/gold winners) on this week's quantum-fear storyline"
       }
     ]
   }
