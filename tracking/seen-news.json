@@ -1594,6 +1594,20 @@
         "posted_at": "2026-12-06T15:40:00Z",
         "source": "Bitcoinist (via DigestWire) / CoinOTAG",
         "note": "Update to earlier '$3.9B Liquidated' / '$3.5-3.9B' figures \u2014 cumulative total since Dec 1 grew to $5.32B across four exchanges; $2.81B single-day tally ranks among the ten largest liquidation events ever."
+      },
+      {
+        "headline": "Bitcoin Fear Gauge Shatters FTX-Era Record",
+        "hash": "5a36594be988130caa724d823336621d2d3c5abc50660c808d683b8d3c6ae886",
+        "posted_at": "2026-12-06T18:40:00Z",
+        "source": "CoinDesk",
+        "note": "New headline \u2014 first dedicated coverage of the BVIV implied-volatility index hitting an all-time high of 146.56%, surpassing the Nov 2022 FTX-era record of 112%"
+      },
+      {
+        "headline": "Ethereum Foundation Tells Tornado Cash Users: Withdraw Now",
+        "hash": "a9fcb3e4421032871b6e7d20335130ccab87d9f85af0ed401420a122d8e22af0",
+        "posted_at": "2026-12-06T18:40:00Z",
+        "source": "The Block",
+        "note": "New headline \u2014 Ethereum Foundation discloses BN254 zero-knowledge cryptography is breakable by modern computers, urging withdrawal of ~$444M held in Tornado Cash pools; distinct from the general AI/quantum encryption-fear coverage earlier today"
       }
     ]
   }
