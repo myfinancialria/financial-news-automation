@@ -90,7 +90,7 @@
         "hash": "80ca5c384a4d71b25e51ba45d36d9ff7314912e6bb5990092e06e8b5f77a71c8",
         "posted_at": "2026-12-02T21:41:00Z",
         "source": "The Wall Street Journal (via Yahoo Finance / Fool.com)",
-        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged \u2014 deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
+        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged — deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
       }
     ],
     "2026-11-29": [
@@ -1524,6 +1524,20 @@
         "posted_at": "2026-12-06T00:40:00Z",
         "source": "Reuters / 24/7 Wall St. (via Yahoo Finance)",
         "note": "Update to 2026-12-05 \"Trump Media Wires $25M to Cover Bitcoin Margin Call\": full $450M loan structure and LTV/liquidation terms now detailed as BTC slide pushes both loans closer to forced-sale thresholds"
+      },
+      {
+        "headline": "Bitcoin Crashes to 2-Year Low, $3.9B Liquidated",
+        "hash": "06ca0d302ee9e7a2f4ec46c97d3fbf85826b31cad2231be359801d0618ceec87",
+        "posted_at": "2026-12-06T03:40:00Z",
+        "source": "CoinDesk / Bravenewcoin / CBS News",
+        "note": "Update to 2026-12-06 'Standard Chartered Slashes Bitcoin Target to $60K' and prior days' quantum-fear coverage: fresh intraday low near $40,900, liquidations grew to $3.6-3.9B, and Glassnode's options skew newly compared to 2022 Three Arrows/FTX panic levels"
+      },
+      {
+        "headline": "Trump Media's Bitcoin Loan Nears Forced Liquidation",
+        "hash": "e7737a2008ee55781179670ff9f4f9407e4325023ccb1789219a7278063ee05b",
+        "posted_at": "2026-12-06T03:40:00Z",
+        "source": "The Deep Dive / Reuters / Cointelegraph",
+        "note": "Update to 2026-12-06 'Trump Media's $450M Bitcoin Loans Face Mounting Strain': specific contract terms show the lender can seize more bitcoin without a margin-call cure period past 87% LTV, and bitcoin's further ~19% slide since disclosure pushes the loan deep into that zone"
       }
     ]
   }
