@@ -1623,6 +1623,20 @@
         "source": "TheStreet / Simply Wall St / Yahoo Finance",
         "note": "New headline \u2014 first dedicated coverage of Broadcom in this week's AI-selloff narrative; ties the OpenAI revenue-miss fallout to a concrete upcoming catalyst, Broadcom's Dec. 9 earnings"
       }
+    ],
+    "2026-12-07": [
+      {
+        "headline": "Woolworths Breach Exposes 10.3M Customers",
+        "hash": "ae1000b3330936a397be4fcdd8ab4c1031224c0bd73bfd1724272a4d7e727198",
+        "posted_at": "2026-12-07T00:40:00Z",
+        "source": "ABC News (Australia)"
+      },
+      {
+        "headline": "Bitcoin Rebounds 14.7% From Weekend Low",
+        "hash": "f40b40c8786126a939b4c939e1af185b2d4ba04ad925a427a167c8255d42ef98",
+        "posted_at": "2026-12-07T00:40:00Z",
+        "source": "Bitcoin.com / DigestWire"
+      }
     ]
   }
 }
