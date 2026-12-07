@@ -1696,6 +1696,19 @@
         "posted_at": "2026-12-07T15:40:00Z",
         "source": "SM Energy / SEC Filing",
         "hash": "1b703da3a9ebbe6a22ca5507c5a069168beb2b6210971361a0f446a95d70005a"
+      },
+      {
+        "headline": "Verizon Strikes $8B Deals for Fiber, Spectrum",
+        "hash": "b00f9ad2a4e4774526cfd8a939d08cb30da511ae3b26a15ed9ce23f6464f7e7e",
+        "posted_at": "2026-12-07T18:40:00Z",
+        "source": "Bloomberg / Verizon Press Release"
+      },
+      {
+        "headline": "Wall Street Slides Anew Ahead of Fed Decision",
+        "hash": "9f972d8f74d396a1c0cefdbdb2f1e2fef962b3101dae9f1a01cd1b86a520f9a6",
+        "posted_at": "2026-12-07T18:40:00Z",
+        "source": "The Motley Fool",
+        "note": "Market-wide update distinct from earlier Nvidia/Tesla/bitcoin single-name stories today: fresh midday index levels, yields, gold and bitcoin price ahead of Wednesday Fed decision."
       }
     ]
   }
