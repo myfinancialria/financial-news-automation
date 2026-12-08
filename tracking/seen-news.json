@@ -1795,6 +1795,18 @@
         "hash": "49530591dbe97e891d5fbe3fe9537cb4e98295879cc73b381ab83a7bd363a136",
         "posted_at": "2026-12-08T15:40:00Z",
         "source": "Yahoo Finance"
+      },
+      {
+        "headline": "Anthropic Bans Claude From Breaking Cryptography",
+        "hash": "17f444252a7c579ec80a4f863a33b6c2c1d9d53b1f54891ad367861d855fd77f",
+        "posted_at": "2026-12-08T18:40:00Z",
+        "source": "Yahoo Finance"
+      },
+      {
+        "headline": "US Trade Deficit Hits 19-Month High on AI Imports",
+        "hash": "13de1438017d0640cd587314a4f45ffa7ffaa35ec1d1d5a57929ba70d9c5844e",
+        "posted_at": "2026-12-08T18:40:00Z",
+        "source": "Yahoo Finance"
       }
     ]
   }
