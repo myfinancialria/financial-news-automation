@@ -1722,6 +1722,20 @@
         "posted_at": "2026-12-07T21:40:00Z",
         "source": "CME Group"
       }
+    ],
+    "2026-12-08": [
+      {
+        "headline": "Taiwan Stocks Crash 5% on Nvidia Shipment Review",
+        "hash": "a8031492ba4d99684a9842750a5cbe17c710b498cdbeb7a9bbf60f34e70605c4",
+        "posted_at": "2026-12-08T00:40:00Z",
+        "source": "Bloomberg / Yahoo Finance"
+      },
+      {
+        "headline": "Oil Climbs Near $93 After UAE Tanker Attacks",
+        "hash": "268a921a01ed960645f0ccf7370e10bff36a19a1c0b6943d458341733c019da6",
+        "posted_at": "2026-12-08T00:40:00Z",
+        "source": "Invezz / Reuters"
+      }
     ]
   }
 }
