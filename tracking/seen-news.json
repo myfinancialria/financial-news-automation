@@ -1918,6 +1918,20 @@
         "posted_at": "2026-12-08T21:40:00Z",
         "hash": "d289ba9f15fabd72003c0f826fdc69563b24bd4368f68178a8d68080d107494c"
       }
+    ],
+    "2026-12-10": [
+      {
+        "headline": "Broadcom Posts Blowout Q4, AI Chip Sales Surge 245%",
+        "hash": "0315320e10e9b7c5efce1b5217358e3f921e97278ea6b76e19e98dd6e32a22ec",
+        "posted_at": "2026-12-10T00:40:00Z",
+        "source": "Broadcom Inc. (Official Earnings Release / StockTitan)"
+      },
+      {
+        "headline": "Adobe Beats on Q4 But Stock Slides on Weak ARR",
+        "hash": "5f038fb2383a9b010f3cc2100416e6d801118ffd891e7e98fb24048dc37751e3",
+        "posted_at": "2026-12-10T00:40:00Z",
+        "source": "Adobe Inc. (Official Earnings Release)"
+      }
     ]
   }
 }
