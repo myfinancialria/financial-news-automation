@@ -1943,6 +1943,18 @@
         "hash": "eb74ece0f2c5a429db71f98dc36db4ee9d0d5c41a18c3c5dcc15f032aef56584",
         "posted_at": "2026-12-10T03:40:00Z",
         "source": "CNBC"
+      },
+      {
+        "headline": "Fed Hikes Rates to 4.25%, Signals More Ahead",
+        "source": "Federal Reserve (Official Press Release)",
+        "hash": "9a282cb2894954b6feb78f93cc1b48fbca13254c0d0763e67afee87a3d179d92",
+        "posted_at": "2026-12-10T06:40:00Z"
+      },
+      {
+        "headline": "Nu Skin to Go Private in $320M Buyout",
+        "source": "Nu Skin Enterprises (Official SEC Filing / Press Release)",
+        "hash": "1e25139961a9a49796e6bfbd7716a2ef4d4557cb443b17a8f69ba9dced92f3eb",
+        "posted_at": "2026-12-10T06:40:00Z"
       }
     ]
   }
