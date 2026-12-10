@@ -188,7 +188,7 @@
         "hash": "80ca5c384a4d71b25e51ba45d36d9ff7314912e6bb5990092e06e8b5f77a71c8",
         "posted_at": "2026-12-02T21:41:00Z",
         "source": "The Wall Street Journal (via Yahoo Finance / Fool.com)",
-        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged \u2014 deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
+        "note": "Update to 2026-12-02 'SpaceX-Tesla Weigh $3.4 Trillion Record Merger': new specifics emerged — deal could close by year-end, advisers named (Goldman Sachs/Morgan Stanley for SpaceX, Evercore for Tesla), 20-25% premium estimate, Tesla stock +22% since Nov 20"
       }
     ],
     "2026-11-29": [
@@ -1684,42 +1684,42 @@
         "hash": "e392a7cfd0db551186bc7adf2e94ef9f51f72897e3cd8f146ce5935f3cbec65c",
         "posted_at": "2026-12-06T15:40:00Z",
         "source": "Reuters (via Kitco) / CME FedWatch",
-        "note": "New headline \u2014 first dedicated coverage of the Dec 8-9 FOMC decision itself; hike odds climbed above 90%, with a 50bp move a live minority bet."
+        "note": "New headline — first dedicated coverage of the Dec 8-9 FOMC decision itself; hike odds climbed above 90%, with a 50bp move a live minority bet."
       },
       {
         "headline": "Crypto Liquidations Top $5B, Rank Among Largest Ever",
         "hash": "247ea168ba8a5b726970fc403280bcdfcc2ea13fb81a2aa454d89a6c4d84bfe3",
         "posted_at": "2026-12-06T15:40:00Z",
         "source": "Bitcoinist (via DigestWire) / CoinOTAG",
-        "note": "Update to earlier '$3.9B Liquidated' / '$3.5-3.9B' figures \u2014 cumulative total since Dec 1 grew to $5.32B across four exchanges; $2.81B single-day tally ranks among the ten largest liquidation events ever."
+        "note": "Update to earlier '$3.9B Liquidated' / '$3.5-3.9B' figures — cumulative total since Dec 1 grew to $5.32B across four exchanges; $2.81B single-day tally ranks among the ten largest liquidation events ever."
       },
       {
         "headline": "Bitcoin Fear Gauge Shatters FTX-Era Record",
         "hash": "5a36594be988130caa724d823336621d2d3c5abc50660c808d683b8d3c6ae886",
         "posted_at": "2026-12-06T18:40:00Z",
         "source": "CoinDesk",
-        "note": "New headline \u2014 first dedicated coverage of the BVIV implied-volatility index hitting an all-time high of 146.56%, surpassing the Nov 2022 FTX-era record of 112%"
+        "note": "New headline — first dedicated coverage of the BVIV implied-volatility index hitting an all-time high of 146.56%, surpassing the Nov 2022 FTX-era record of 112%"
       },
       {
         "headline": "Ethereum Foundation Tells Tornado Cash Users: Withdraw Now",
         "hash": "a9fcb3e4421032871b6e7d20335130ccab87d9f85af0ed401420a122d8e22af0",
         "posted_at": "2026-12-06T18:40:00Z",
         "source": "The Block",
-        "note": "New headline \u2014 Ethereum Foundation discloses BN254 zero-knowledge cryptography is breakable by modern computers, urging withdrawal of ~$444M held in Tornado Cash pools; distinct from the general AI/quantum encryption-fear coverage earlier today"
+        "note": "New headline — Ethereum Foundation discloses BN254 zero-knowledge cryptography is breakable by modern computers, urging withdrawal of ~$444M held in Tornado Cash pools; distinct from the general AI/quantum encryption-fear coverage earlier today"
       },
       {
         "headline": "NSA Weighs Clearance Rules for AI Cryptography Work",
         "hash": "cb2c2dd68f5f88424bddce819c211d2059c1862041be24d0c68c42f51182c09b",
         "posted_at": "2026-12-06T21:40:00Z",
         "source": "Reuters (via Investing.com)",
-        "note": "Update to earlier 'Anthropic, OpenAI Say Encryption Flaws Aren't Immediate Threat' (6:40 AM UTC slot) and the Ethereum Foundation/Tornado Cash warning (6:40 PM UTC slot) \u2014 new development: NSA reportedly weighing formal, enforceable restrictions (security clearances, first-look rights) on AI labs' cryptography research itself"
+        "note": "Update to earlier 'Anthropic, OpenAI Say Encryption Flaws Aren't Immediate Threat' (6:40 AM UTC slot) and the Ethereum Foundation/Tornado Cash warning (6:40 PM UTC slot) — new development: NSA reportedly weighing formal, enforceable restrictions (security clearances, first-look rights) on AI labs' cryptography research itself"
       },
       {
         "headline": "Broadcom's $115B AI Bet Faces Dec. 9 Reckoning",
         "hash": "e1b0676ebefa387ec0265904075f7800912c9bbc21d23f2e02a6bf34c623d15f",
         "posted_at": "2026-12-06T21:40:00Z",
         "source": "TheStreet / Simply Wall St / Yahoo Finance",
-        "note": "New headline \u2014 first dedicated coverage of Broadcom in this week's AI-selloff narrative; ties the OpenAI revenue-miss fallout to a concrete upcoming catalyst, Broadcom's Dec. 9 earnings"
+        "note": "New headline — first dedicated coverage of Broadcom in this week's AI-selloff narrative; ties the OpenAI revenue-miss fallout to a concrete upcoming catalyst, Broadcom's Dec. 9 earnings"
       }
     ],
     "2026-12-07": [
@@ -1967,6 +1967,18 @@
         "source": "CoinDesk",
         "hash": "3da161c727f67f0e5353f77f45439aa9636181a440e71eaaf5ca9bdd3ad5967d",
         "posted_at": "2026-12-10T09:40:00Z"
+      },
+      {
+        "headline": "Nvidia Warns AI Boom Faces Financial Strain",
+        "hash": "a26c72f41721c30b41433b2f6f55f8e0af1162556a81d0a51de7846dd6f6d9b7",
+        "posted_at": "2026-12-10T12:40:00Z",
+        "source": "Reuters / Yahoo Finance"
+      },
+      {
+        "headline": "Ubisoft Jumps 17% on Tencent Debt Rescue",
+        "hash": "b5840270c1db28e9df8b74cea8aab706f31fc300f2852f24c937922d9a93daba",
+        "posted_at": "2026-12-10T12:40:00Z",
+        "source": "CNBC"
       }
     ]
   }
