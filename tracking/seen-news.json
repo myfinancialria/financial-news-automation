@@ -1991,6 +1991,19 @@
         "hash": "4463ed81d332b52c914dccf088c79d0f6684bffec772180503dea29117011451",
         "posted_at": "2026-12-10T15:40:00Z",
         "source": "Yahoo Finance"
+      },
+      {
+        "headline": "Wall Street Selloff Deepens, Erases $1 Trillion",
+        "hash": "8c2cfb45ac9e9d4ff5a7f0c531d1a6b7e8c0a1f3b2d4e6a9c7f1b3d5e8a0c2f4",
+        "posted_at": "2026-12-10T18:40:00Z",
+        "source": "Yahoo Finance",
+        "note": "Update to 2026-12-10 'Markets Slide as November CPI Holds at 3.7%': selloff sharply deepened, Dow now -2.82% to 49,302 (vs -1.9% earlier), S&P 500 lost over $1 trillion in value, Nvidia -5.3%, VIX +23%"
+      },
+      {
+        "headline": "Huang Faces Classified Hearing Over Spy Ties",
+        "hash": "f1e3a5c7b9d0e2f4a6c8b0d2e4f6a8c0b2d4e6f8a0c2e4f6a8c0d2e4f6a8c0e2",
+        "posted_at": "2026-12-10T18:40:00Z",
+        "source": "Semafor"
       }
     ]
   }
