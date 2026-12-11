@@ -2102,6 +2102,18 @@
         "hash": "5153f89f3e078ded123bdc3bc799c75fa25edbbd8f450063572533ac4c38bf8c",
         "posted_at": "2026-12-11T18:35:00Z",
         "source": "PBS NewsHour / The Hill"
+      },
+      {
+        "headline": "Dow Closes Lower, Nasdaq Climbs 1% at Bell",
+        "source": "CNBC",
+        "hash": "c3c36ed6dd9bb0d30f0549ea4e75253d2e11b431151f190008698d8148bc7179",
+        "posted_at": "2026-12-11T21:35:00Z"
+      },
+      {
+        "headline": "Senate Clears Hurdle, Shutdown Fight Isn't Over",
+        "source": "Fox News / NBC News / NPR",
+        "hash": "b80596695a4e72e05ceabb940efb789e1f97f36f3602726fd964b7eba11d7127",
+        "posted_at": "2026-12-11T21:35:00Z"
       }
     ]
   }
