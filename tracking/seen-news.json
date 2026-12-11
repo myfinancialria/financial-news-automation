@@ -2090,6 +2090,18 @@
         "source": "Reuters (via WNCY)",
         "hash": "8a26f7299b480264a59e3179e0491342f5ec97990c23d402963b5808d5528995",
         "posted_at": "2026-12-11T15:35:00Z"
+      },
+      {
+        "headline": "Wall Street Rallies as Oil Prices Tumble 5%",
+        "hash": "88fc2b257ef3c0070a264c0eab190108a6612d92c4e8238da329dfecce032eb2",
+        "posted_at": "2026-12-11T18:35:00Z",
+        "source": "Yahoo Finance"
+      },
+      {
+        "headline": "Senate Races to Avert Midnight Shutdown",
+        "hash": "5153f89f3e078ded123bdc3bc799c75fa25edbbd8f450063572533ac4c38bf8c",
+        "posted_at": "2026-12-11T18:35:00Z",
+        "source": "PBS NewsHour / The Hill"
       }
     ]
   }
