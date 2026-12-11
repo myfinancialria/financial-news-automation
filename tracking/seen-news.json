@@ -2017,6 +2017,20 @@
         "posted_at": "2026-12-10T21:40:00Z",
         "source": "Costco Wholesale Corporation (SEC 8-K Filing) / The Company Chronicle"
       }
+    ],
+    "2026-12-11": [
+      {
+        "headline": "Lawmakers Unsatisfied After Huang's Classified Hearing",
+        "hash": "ea2db5e3efb69495227df06841da50ed8a468fd34b3b86bf30599bc1a6c60d66",
+        "posted_at": "2026-12-11T00:40:00Z",
+        "source": "CNBC"
+      },
+      {
+        "headline": "Samsung, SK Hynix Sink on AI Funding Fears",
+        "hash": "370202bbf963f1aba76030ff16c27d905df6a8c334fb57530ef0252908c0ab86",
+        "posted_at": "2026-12-11T00:40:00Z",
+        "source": "Seoul Economic Daily / CNBC"
+      }
     ]
   }
 }
