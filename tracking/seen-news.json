@@ -2115,6 +2115,20 @@
         "hash": "b80596695a4e72e05ceabb940efb789e1f97f36f3602726fd964b7eba11d7127",
         "posted_at": "2026-12-11T21:35:00Z"
       }
+    ],
+    "2026-12-12": [
+      {
+        "headline": "Shutdown Clock Expires, Brief Lapse Now Likely",
+        "hash": "db6691677749c3828de78fc79134d1b5f999a032736a4f702d732c5945d9edf5",
+        "posted_at": "2026-12-12T00:35:00Z",
+        "source": "ABC News"
+      },
+      {
+        "headline": "Fed's Cook Pushes for Two or Three More Hikes",
+        "hash": "5b72b1f0615635de429135d396006210f15dbec52a733335186cc6247085d736",
+        "posted_at": "2026-12-12T00:35:00Z",
+        "source": "Reuters (via WHTC)"
+      }
     ]
   }
 }
