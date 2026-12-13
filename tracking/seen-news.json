@@ -2214,6 +2214,20 @@
         "posted_at": "2026-12-12T21:35:00Z",
         "source": "CoinDesk"
       }
+    ],
+    "2026-12-13": [
+      {
+        "headline": "Bank Stocks Enter Bear Market on Rate, AI Fears",
+        "hash": "c2f655c470c76c023cd71afc134e8fff3bbae0eea58a9207b54f7e2096295557",
+        "posted_at": "2026-12-13T00:35:00Z",
+        "source": "Bloomberg (via Yahoo Finance)"
+      },
+      {
+        "headline": "BofA Says Stock Selloff Is a Fed Tool, Not a Flaw",
+        "hash": "306c0a510b72c5ee3996f903ad5e24bf9eaecbb1358b46d94c575beb75baf702",
+        "posted_at": "2026-12-13T00:35:00Z",
+        "source": "Fortune (via Yahoo Finance)"
+      }
     ]
   }
 }
