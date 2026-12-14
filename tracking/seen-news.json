@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-14": [
+      {
+        "headline": "Asia Stocks Jump as Tech, Chips Rebound",
+        "hash": "bc6951436d1d6c4939a898bcba3fb0c2c5febcbe88daa83f6988ba0405cf1dce",
+        "posted_at": "2026-12-14T00:35:00Z",
+        "source": "Bloomberg (via Swissinfo)"
+      },
+      {
+        "headline": "Trump Set to Sign Vietnam Trade Deal at G20",
+        "hash": "929410fbcbcb2894461564f87cb06806cfaa46e649ae18eecd3c09fb3bcdf0d6",
+        "posted_at": "2026-12-14T00:35:00Z",
+        "source": "CNBC"
+      }
+    ],
     "2026-12-09": [
       {
         "headline": "Asian Stocks Slide as Fed Decision Looms",
