@@ -2399,6 +2399,20 @@
         "posted_at": "2026-12-13T21:35:00Z",
         "source": "Reuters (via Investing.com)"
       }
+    ],
+    "2026-12-15": [
+      {
+        "headline": "Trump Signs $500B India Trade Deal at G20",
+        "hash": "bfb5f90b0cbc24edec115e3bfbb7218a69574e5e64e505fc718a4e2b8571c660",
+        "posted_at": "2026-12-15T00:35:00Z",
+        "source": "Reuters (via Yahoo Finance)"
+      },
+      {
+        "headline": "Cloudflare Lands $8.6B AI Infrastructure Deal",
+        "hash": "c785a2f8088f63101767bd3fdc83510798adf83cf99151f405fbad1d85551375",
+        "posted_at": "2026-12-15T00:35:00Z",
+        "source": "Reuters (via Investing.com)"
+      }
     ]
   }
 }
