@@ -2486,6 +2486,19 @@
         "hash": "91a480920dee5aa6d2d9ba05e19832559107c5528dbb4084e4cdea7dcef6408f",
         "posted_at": "2026-12-15T18:35:00Z",
         "source": "CNBC"
+      },
+      {
+        "headline": "Dow Plunges 786 Points, Erases 2026 Gains",
+        "hash": "4ce78314271b2d9718ca79a2116258db77937f671df57f24217ff6f274eb4b2f",
+        "posted_at": "2026-12-15T21:35:00Z",
+        "source": "CNBC / Yahoo Finance",
+        "note": "Update to 2026-12-15T15:35:00Z 'US PPI Cools to 5.7%, Core Inflation Still Hot': the midday rally reversed hard into the close as the Dow erased all 2026 gains and Nvidia sank below $120"
+      },
+      {
+        "headline": "Anthropic Stock Hits Record High on Buy Ratings",
+        "hash": "105f900dde2f40d4aae16cd9f194f41cdeb2fccd81ce6da4bab07dbe30411d65",
+        "posted_at": "2026-12-15T21:35:00Z",
+        "source": "Yahoo Finance / CNBC"
       }
     ]
   }
