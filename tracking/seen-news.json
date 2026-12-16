@@ -1,6 +1,21 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-16": [
+      {
+        "headline": "Nvidia Shares Fall 50% From October Record",
+        "hash": "f2ee1c8968af6e9e0caaf70f76808b28222cf1e3088b4dafd40990e6eb10433a",
+        "posted_at": "2026-12-16T00:35:00Z",
+        "source": "Investing.com",
+        "note": "Update to 2026-12-15T21:35:00Z 'Dow Plunges 786 Points, Erases 2026 Gains': confirms Nvidia's drop hit exactly 50.2% from its October 6 record close and $2.9T in lost market value"
+      },
+      {
+        "headline": "Trump Discussed Nvidia's Huang Scandal With Xi",
+        "hash": "2f9527f84111c674a09afc1f5e1bf76e0e99359bf8aa67405119747b2f648d62",
+        "posted_at": "2026-12-16T00:35:00Z",
+        "source": "Reuters (via Investing.com)"
+      }
+    ],
     "2026-12-14": [
       {
         "headline": "Asia Stocks Jump as Tech, Chips Rebound",
