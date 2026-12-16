@@ -76,6 +76,19 @@
         "hash": "eb99df28f71eefcaa77a15f138fb43472afb210b675491ff8c635797c914a79a",
         "posted_at": "2026-12-16T15:35:00Z",
         "source": "Associated Press"
+      },
+      {
+        "headline": "AppLovin Makes Binding $1.5B Bid for Criteo",
+        "hash": "024d16fea0cfe99f448718a89438dd2863e5079f7fa904e58d91bcb06d9ccd79",
+        "posted_at": "2026-12-16T18:35:00Z",
+        "source": "Reuters / SEC Filings"
+      },
+      {
+        "headline": "Micron Jumps 6% on Apple's $8.5B Chip Deal",
+        "hash": "f3135b06f78a056a614d81665a2bae89ee62c47c25cc8f2f5dbdd85b0dcefbd1",
+        "posted_at": "2026-12-16T18:35:00Z",
+        "source": "The Motley Fool",
+        "note": "Distinct from 3:35 PM UTC AI-rebound mention of Micron +4.5%: this update attributes a fresh +6% midday move specifically to Apple's new $8.5B memory-chip supply commitment ahead of Micron's Thursday earnings"
       }
     ],
     "2026-12-14": [
