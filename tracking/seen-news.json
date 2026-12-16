@@ -26,6 +26,18 @@
         "hash": "3be8a213347e8f758db5fd415d1a268a1e5385d23243ba949f000f566098a742",
         "posted_at": "2026-12-16T03:35:00Z",
         "source": "CNBC"
+      },
+      {
+        "headline": "AMP Forecasts Mild Recession, ASX Banks Slide",
+        "hash": "ffa341d17d2fedb3f3d15b5c94c83f685c7b1e7d206c524d3196005fdb211a57",
+        "posted_at": "2026-12-16T06:35:00Z",
+        "source": "ABC News (Australia)"
+      },
+      {
+        "headline": "Bitcoin Sinks Below $45,000 Amid Extreme Fear",
+        "hash": "1d211da83f54b9cf9045cc27b6aa30593e02e0e0b2b067d7ab2e5a7dbfa844ba",
+        "posted_at": "2026-12-16T06:35:00Z",
+        "source": "Analytics Insight (CoinGecko data)"
       }
     ],
     "2026-12-14": [
