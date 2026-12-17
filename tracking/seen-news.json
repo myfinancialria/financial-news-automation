@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-17": [
+      {
+        "headline": "Google to Pay $1B in Record COPPA Settlement",
+        "hash": "b5898241364dcc70b850b3b50ae78a5b18b92fd060a95d3ae9349362699cff28",
+        "posted_at": "2026-12-17T00:35:00Z",
+        "source": "Reuters (via Yahoo Finance/Deadline)"
+      },
+      {
+        "headline": "TSMC Confirms $22.6B Texas Chip Megaplant",
+        "hash": "b04a9b7caa6bb262f1d5a3be65a342f06b1e52c8fa030da143f696012001c16c",
+        "posted_at": "2026-12-17T00:35:00Z",
+        "source": "Reuters (via Investing.com)"
+      }
+    ],
     "2026-12-16": [
       {
         "headline": "Nvidia Shares Fall 50% From October Record",
