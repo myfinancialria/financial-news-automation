@@ -77,6 +77,20 @@
         "hash": "13ceae9eb6584b6208f4f4b716c9795e55672c4ad83038e1473e89245a2af1db",
         "posted_at": "2026-12-18T15:35:00Z",
         "source": "NIKE, Inc. SEC 8-K Filing / Associated Press"
+      },
+      {
+        "headline": "S&P Rally Broadens as Cybersecurity Stocks Surge",
+        "hash": "237939b5c62cf119c89b97a52b89749ec13e72f7cf44dac68ecd0139b56bf615",
+        "posted_at": "2026-12-18T18:35:00Z",
+        "source": "TheStreet Pro (Stock Market Today)",
+        "note": "Update to 15:35Z 'Micron Slide Halts Wall Street's AI Rally': afternoon breadth improved sharply \u2014 92% of S&P 500 stocks higher, all 11 sectors green, cybersecurity leads on BofA Buy ratings, value beats growth by widest margin since 2000"
+      },
+      {
+        "headline": "Bitcoin Slides Back Below $45K, Erasing Rebound",
+        "hash": "c15a66f6ff54aaefcd6faf3fb13e29b170f995282b2b7bb675b9d58dfceb9f78",
+        "posted_at": "2026-12-18T18:35:00Z",
+        "source": "Yahoo Finance (Markets Live Blog)",
+        "note": "Update to 00:35Z 'Bitcoin Rebounds Above $45K, Fragile Recovery': the rebound reversed in US afternoon trading, bitcoin back under $45K and crypto-linked stocks (MSTR, COIN, HOOD) slipping, amid this week's central-bank rate hikes"
       }
     ],
     "2026-12-17": [
