@@ -13,6 +13,19 @@
         "hash": "6a6f1a2cd7c12c16e9e157c8334d6b97d4bf524daafed07aa2899fb5cdf49502",
         "posted_at": "2026-12-18T00:35:00Z",
         "source": "StockNow AI / investingLive (Reuters-sourced data)"
+      },
+      {
+        "headline": "BOJ Hikes Rates to 1.5%, Highest Since 1995",
+        "hash": "0a3fc24ec0f5dae3a39d31bfbed7224c52ab5220ad0511761dd1529ac6c45f6f",
+        "posted_at": "2026-12-18T03:35:00Z",
+        "source": "piqmarkets / Nikkei Asia / Japan Times (Reuters-sourced data)",
+        "note": "Update to 00:35Z 'Markets Brace for Bank of Japan Rate Hike': decision now confirmed \u2014 25bp hike to 1.5% in a 7-2 vote, the third hike this year, with inflation and yen context"
+      },
+      {
+        "headline": "US Futures Slip, Gold Drops After BOJ Hike",
+        "hash": "438255e72d2e03780137f4e479d1c179084355405e55d777718598f5ff075bc5",
+        "posted_at": "2026-12-18T03:35:00Z",
+        "source": "SquawkNews Market Brief"
       }
     ],
     "2026-12-17": [
