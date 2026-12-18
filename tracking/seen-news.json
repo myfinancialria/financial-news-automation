@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-18": [
+      {
+        "headline": "Bitcoin Rebounds Above $45K, Fragile Recovery",
+        "hash": "46019400e1b1326272020631f8a365f9a522a4b67dc1ae65791126c6941ee49a",
+        "posted_at": "2026-12-18T00:35:00Z",
+        "source": "Eurasia Business News (via CoinMarketCap data)"
+      },
+      {
+        "headline": "Markets Brace for Bank of Japan Rate Hike",
+        "hash": "6a6f1a2cd7c12c16e9e157c8334d6b97d4bf524daafed07aa2899fb5cdf49502",
+        "posted_at": "2026-12-18T00:35:00Z",
+        "source": "StockNow AI / investingLive (Reuters-sourced data)"
+      }
+    ],
     "2026-12-17": [
       {
         "headline": "Google to Pay $1B in Record COPPA Settlement",
