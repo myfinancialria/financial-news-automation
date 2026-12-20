@@ -1,6 +1,21 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-20": [
+      {
+        "headline": "Iran Says More Tankers Hit by Hormuz Mines",
+        "hash": "77ccd54c31c306796a6338ab917bb99054e6beb8aaa4ad47ed8a603b8da05240",
+        "posted_at": "2026-12-20T00:35:00Z",
+        "source": "Investing.com (via IRGC, ISNA)"
+      },
+      {
+        "headline": "Bitcoin Tops $47K Despite Mounting Custody Risks",
+        "hash": "0235ec43c1be05eb4f80927eb72720c3897dedcf17a225b81c9e32b99b0dc439",
+        "posted_at": "2026-12-20T00:35:00Z",
+        "source": "Investing.com",
+        "note": "Update to 2026-12-19T06:35:00Z 'Bitcoin Tops $47K as Dormant Wallets Stir Crypto': new details on $343.6M dormant-wallet transfers tied to NY lawsuit, Binance's 16-provider transfer restrictions, and Forward Industries' $548M loss/refinancing"
+      }
+    ],
     "2026-12-18": [
       {
         "headline": "Bitcoin Rebounds Above $45K, Fragile Recovery",
