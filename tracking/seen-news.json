@@ -62,6 +62,19 @@
         "hash": "3038f61469db5e9dd428b96e883bf23b9a1585117169fa6ebbe7a48a71a56816",
         "posted_at": "2026-12-21T12:35:00Z",
         "source": "Reuters (via Investing.com)"
+      },
+      {
+        "headline": "Alphabet Jumps 4.6% on Gemini Helium Launch",
+        "hash": "ce8c2544c080a42e899e05cf2c165a2cdb7cebab79dc52e8a020fed7442ea166",
+        "posted_at": "2026-12-21T15:35:00Z",
+        "source": "Investing.com"
+      },
+      {
+        "headline": "Anthropic Slides as WV Data Center Collapses",
+        "hash": "192b66377edb9533e2ebfa9c0ebc7f01b0fb08b4fa21ddfe777a61f3d290986b",
+        "posted_at": "2026-12-21T15:35:00Z",
+        "source": "Investing.com",
+        "note": "Update to 06:35Z 'Anthropic Joins the Nasdaq-100 Today': covers the actual post-inclusion price reaction — a sell-the-news reversal to -11.5% intraday, plus new detail on the halted $45B Nscale-built West Virginia data center after a steel-framing collapse"
       }
     ],
     "2026-12-20": [
