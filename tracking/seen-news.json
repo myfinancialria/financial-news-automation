@@ -75,6 +75,19 @@
         "source": "Reuters (via Investing.com)",
         "hash": "fb2cdd940ec884017992f64fa8532a546682f37694776a28d5816c8ee85cb1fe",
         "posted_at": "2026-12-22T15:35:00Z"
+      },
+      {
+        "headline": "CoreWeave Shares Slide on Eisman Bankruptcy Warning",
+        "hash": "4af61394cbf252db12f4b528f48a1442a96591a9675d0af2b59dde5e38085bd3",
+        "posted_at": "2026-12-22T18:35:00Z",
+        "source": "Investing.com"
+      },
+      {
+        "headline": "Semiconductor Rout Deepens, Nasdaq Sheds 1.6%",
+        "hash": "f395331ee5467a8b4782a3626dad9469f09918169519092655f82faaa362477c",
+        "posted_at": "2026-12-22T18:35:00Z",
+        "source": "TheStreet Pro",
+        "note": "Update to 2026-12-22T12:35:00Z 'Chip Stocks Slump as Export Bill Nears Trump's Desk': the sell-off deepened through the afternoon with sharper single-name drops (Coherent -14%, Cadence -12%), a broader market decline, a consumer-confidence miss, and an oil spike on Hormuz tanker attacks"
       }
     ],
     "2026-12-21": [
