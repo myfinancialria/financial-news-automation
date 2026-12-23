@@ -52,6 +52,19 @@
         "posted_at": "2026-12-23T12:35:00Z",
         "source": "TechFlowPost / Reuters",
         "note": "Update to 2026-12-22T21:35:00Z 'S&P Downgrades Nvidia Credit Rating Amid Scandal': confirms the actual session close with index-level figures (Nasdaq -1.08%, S&P 500 -0.42%, Dow -0.04%) and the SOX semiconductor index's sharper 4.57% drop, showing the selloff spread across the whole chip complex"
+      },
+      {
+        "headline": "Hot PCE Inflation Report Rattles Wall Street",
+        "hash": "b33d0020eba5133bd26fa7c4c4dbb83cb8720cac096bd2384899f6d2a7ab1325",
+        "posted_at": "2026-12-23T15:35:00Z",
+        "source": "Yahoo Finance / Bloomberg (via BNN Bloomberg)",
+        "note": "Update to 12:35Z 'Wall Street Awaits Key PCE Inflation Data': resolves with the actual November print (core PCE 3.4% YoY, headline 3.8% YoY, both hotter than expected), 10-year yield above 5.02%, and the mixed index reaction (Dow +0.2%, S&P -0.1%, Nasdaq -0.6%)"
+      },
+      {
+        "headline": "Chubb Strikes $1.2B Deal for ASSA Seguros",
+        "hash": "009ae1214e6474974973065528352af5e3ccd9ae970892cb800b415bc1365e00",
+        "posted_at": "2026-12-23T15:35:00Z",
+        "source": "Investing.com (Reuters)"
       }
     ],
     "2026-12-22": [
