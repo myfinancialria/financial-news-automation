@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-23": [
+      {
+        "headline": "Trump Casts Doubt on Chip Export Bill",
+        "hash": "b9989c26c25f0c3ce078c951c1b4069fecf18b23f1e2e16a5b767b09c40f51ec",
+        "posted_at": "2026-12-23T00:35:00Z",
+        "source": "Investing.com"
+      },
+      {
+        "headline": "Bitcoin Jumps Near $49K on Quantum Research",
+        "hash": "9d12f4a9b2d800ade66c286bb2876f6c92781d3243bdad732e9a5c29d02785d2",
+        "posted_at": "2026-12-23T00:35:00Z",
+        "source": "Investing.com"
+      }
+    ],
     "2026-12-22": [
       {
         "headline": "Wall Street Rallies 4th Day on Alphabet, Meta Gains",
