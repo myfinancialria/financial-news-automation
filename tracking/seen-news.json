@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-25": [
+      {
+        "headline": "Trump to Sign Chip Bill, China Vows Retaliation",
+        "hash": "34ce2945f4be79de2208862bd026548f2656b4650ad9ee405a6ee1483eb659eb",
+        "posted_at": "2026-12-25T00:35:00Z",
+        "source": "Reuters (via Investing.com)"
+      },
+      {
+        "headline": "KPMG Approves Australia Bailout After Audit Scandal",
+        "hash": "b6747f78ed75b9d1a09bc8cfe78b99e41f070fcce7a7c8347cb1e58a1290aab5",
+        "posted_at": "2026-12-25T00:35:00Z",
+        "source": "Reuters (via Investing.com)"
+      }
+    ],
     "2026-12-23": [
       {
         "headline": "Trump Casts Doubt on Chip Export Bill",
