@@ -49,6 +49,18 @@
         "hash": "fb978033d6fbe7ebc9682a505b89c9e3ec676098d87fce06b066c15083886f64",
         "posted_at": "2026-12-25T12:35:00Z",
         "source": "Reuters (via Investing.com)"
+      },
+      {
+        "headline": "Coinbase Hacked for $80M in Deposit Bug Exploit",
+        "hash": "f3c4f6996edc97a458cb22695fd7914f7f7cdb5eb0320ba47c0683219c1793dd",
+        "posted_at": "2026-12-25T15:35:00Z",
+        "source": "CoinDesk"
+      },
+      {
+        "headline": "Sanctioned Sberbank Opens Bitcoin Trading to All",
+        "hash": "c01021570baf0fc6130e326d1e39c0f2817d29b4bc6bb886ec7bf7307aa035fa",
+        "posted_at": "2026-12-25T15:35:00Z",
+        "source": "CoinDesk"
       }
     ],
     "2026-12-23": [
