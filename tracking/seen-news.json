@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-26": [
+      {
+        "headline": "Iraqi Militia Claims Drone Strike on Kuwait Base",
+        "hash": "21e3e925f589c9ee564a119dfada1f8f16c97a824d01de1019b8b35ef193f40e",
+        "posted_at": "2026-12-26T00:35:00Z",
+        "source": "Anadolu Agency"
+      },
+      {
+        "headline": "Russia Strikes Kyiv as Christmas Truce Expires",
+        "hash": "09a4e405bee2051bd373cd820a7579c2541f30fda92cb5355a7870a2778e76d6",
+        "posted_at": "2026-12-26T00:35:00Z",
+        "source": "The Kyiv Independent"
+      }
+    ],
     "2026-12-25": [
       {
         "headline": "Trump to Sign Chip Bill, China Vows Retaliation",
