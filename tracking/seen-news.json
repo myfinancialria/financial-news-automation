@@ -3575,6 +3575,20 @@
         "posted_at": "2026-12-24T21:35:00Z",
         "source": "SEC Filing / The Motley Fool"
       }
+    ],
+    "2026-12-27": [
+      {
+        "headline": "IRGC Threatens Gulf Oil Cutoff, US AI Sites",
+        "hash": "4f310725370693b463833f1c5492213be6a8d6ab17a2424789d3587546886ddb",
+        "posted_at": "2026-12-27T00:35:00Z",
+        "source": "Iran International"
+      },
+      {
+        "headline": "Strait of Hormuz Shipping Plunges 41% on Attacks",
+        "hash": "d24fa9456498616ade762c41a5b603d4e9f72de92840cd7f3fd200437076df8e",
+        "posted_at": "2026-12-27T00:35:00Z",
+        "source": "The National"
+      }
     ]
   }
 }
