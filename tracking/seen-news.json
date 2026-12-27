@@ -3636,6 +3636,18 @@
         "source": "Reuters (via ITV News / Northern Miner)",
         "posted_at": "2026-12-27T12:35:00Z",
         "hash": "0792bd014035b506b554e5cea850773c4063bb8d8a8a2fff55b498035f6ef488"
+      },
+      {
+        "headline": "Gulf Watchdog Doubts Iran's Mine-Strike Claims",
+        "hash": "fc92142ec8c6be1d7f85dbb13d1ab9bc3d6d8bb8f518a01f29f44b18fa541901",
+        "posted_at": "2026-12-27T15:35:00Z",
+        "source": "Iran International (JMIC)"
+      },
+      {
+        "headline": "Bitcoin Steadies Near $50K After Historic Outflows",
+        "hash": "8f1d974c47fc8e8cb00ab294c7224ec3372991c983da1ad3f72df8c9c6699d5c",
+        "posted_at": "2026-12-27T15:35:00Z",
+        "source": "CryptoBriefing / CoinGecko"
       }
     ]
   }
