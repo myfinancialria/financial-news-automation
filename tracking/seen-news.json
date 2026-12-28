@@ -1,6 +1,21 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-28": [
+      {
+        "headline": "Trump Lets Chip Export Bill Become Law",
+        "hash": "2642518a5558177ea15324e2bbefc270d344295f65cd5f21731cbaa41059f268",
+        "posted_at": "2026-12-28T00:35:00Z",
+        "source": "StockAnalysis.com (NBC News-sourced)",
+        "note": "Update to 2026-12-26T03:35:00Z 'Trump Confirms He'll Sign Chip Export Bill' and 2026-12-26T03:35:00Z 'Trump Still Weighing Veto on Chip Export Bill': Trump ultimately does not sign the Export Controls Modernization Act himself, letting it become law without his signature around January 1"
+      },
+      {
+        "headline": "AI Debt Insurance Costs Hit Fresh Records",
+        "hash": "15bc6142e56afdf4f0b73da1a1f42a7ad1242f023f49a1fe193f75ea26588027",
+        "posted_at": "2026-12-28T00:35:00Z",
+        "source": "StockAnalysis.com (Reuters/S&P Global-sourced)"
+      }
+    ],
     "2026-12-26": [
       {
         "headline": "New York Enacts First-in-Nation Data Center Law",
