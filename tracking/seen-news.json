@@ -3,6 +3,19 @@
   "news_archive": {
     "2026-12-28": [
       {
+        "headline": "OpenAI's Q4 Revenue Miss Puts $1T IPO at Risk",
+        "hash": "ad51f0c849e72adcff45e243bb194aa53f694c999c70e0713019344fece6a796",
+        "posted_at": "2026-12-28T15:35:00Z",
+        "source": "Financial Times (via Yahoo Finance/Investing.com)"
+      },
+      {
+        "headline": "Dollar Hits 21-Month High After Cuba Strike",
+        "hash": "626ec5f58aa8a70a3afe2d40935a18f5c3ac08d44a541a52ec6a23cb09ab65ef",
+        "posted_at": "2026-12-28T15:35:00Z",
+        "source": "Reuters (via The National)",
+        "note": "Update to 09:35Z 'Trump Orders Strikes on Cuba, Markets Slide': confirms the strike hit Cuban military facilities, adds firm cross-asset data \u2014 dollar index +0.2% to 106.37 (21-month high), bitcoin -3.7% to $47,886, gold -1.1% to $3,601, and analyst reaction"
+      },
+      {
         "headline": "Goldman Projects 2% US Growth, One More Fed Hike",
         "hash": "1b68c017a464f26748e4753808a9ceb1642e61e4ae543b4aec56e3361b25b8f8",
         "posted_at": "2026-12-28T12:35:00Z",
