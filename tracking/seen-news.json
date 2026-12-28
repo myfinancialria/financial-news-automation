@@ -3,6 +3,19 @@
   "news_archive": {
     "2026-12-28": [
       {
+        "headline": "Dow Sheds 241 Points as Cuba Strike Weighs",
+        "hash": "f2aba79826ba537ac27e7e52ac955712d0c0137f48c0a62aeff9fca9daf00d40",
+        "posted_at": "2026-12-28T21:35:00Z",
+        "source": "CNBC (via Reuters)"
+      },
+      {
+        "headline": "China Unveils Retaliatory Tariffs on US Chip Firms",
+        "hash": "ea647d7058eb0ace5f5199b58142a39de2c4ae1f7d4e126adbfab2377f075720",
+        "posted_at": "2026-12-28T21:35:00Z",
+        "source": "Reuters (via Investing.com)",
+        "note": "Follow-on to Dec 25 'China Vows Resolute Retaliation Over New Chip Law' and 00:35Z 'Trump Lets Chip Export Bill Become Law': Beijing's retaliation warning becomes concrete action with named tariff rates and targeted export-licensing curbs"
+      },
+      {
         "headline": "Micron, SK Hynix Slide on Pentagon's CXMT Delisting",
         "hash": "8b46ed3e762d902397aefa827c5881c96f846f65d42d0db2dc1bca2bff92e854",
         "posted_at": "2026-12-28T18:35:00Z",
