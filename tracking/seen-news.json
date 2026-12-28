@@ -3,6 +3,18 @@
   "news_archive": {
     "2026-12-28": [
       {
+        "headline": "Micron, SK Hynix Slide on Pentagon's CXMT Delisting",
+        "hash": "8b46ed3e762d902397aefa827c5881c96f846f65d42d0db2dc1bca2bff92e854",
+        "posted_at": "2026-12-28T18:35:00Z",
+        "source": "CNBC"
+      },
+      {
+        "headline": "Bitcoin Poised for First Back-to-Back Annual Loss",
+        "hash": "3e86887320df3c60807b6d9cc91163745d8fb1658d996c1cb98224ebe7d5dfd8",
+        "posted_at": "2026-12-28T18:35:00Z",
+        "source": "CoinMarketCap data (via CNBC)"
+      },
+      {
         "headline": "OpenAI's Q4 Revenue Miss Puts $1T IPO at Risk",
         "hash": "ad51f0c849e72adcff45e243bb194aa53f694c999c70e0713019344fece6a796",
         "posted_at": "2026-12-28T15:35:00Z",
