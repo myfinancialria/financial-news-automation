@@ -1,6 +1,21 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-29": [
+      {
+        "headline": "SK Hynix Faces China License Cliff at Dalian",
+        "hash": "c103c2a03280d852ba40a28cbe19ace1dd1a1e80538c7299fc34d09f9ffe01a5",
+        "posted_at": "2026-12-29T00:35:00Z",
+        "source": "Asia Times (Reuters-sourced)",
+        "note": "Builds on 2026-12-28T21:35:00Z 'China Unveils Retaliatory Tariffs on US Chip Firms': new angle on a related but distinct chokepoint \u2014 SK Hynix's Dalian NAND plant license expires at year-end with no 2027 US authorization yet issued"
+      },
+      {
+        "headline": "Wall Street's Bull Market Cools Into 2027",
+        "hash": "fd6ebf6cf716a8ba80ead3c5a5c7e06ea01671d7868a88cf0e40e98e3916b23d",
+        "posted_at": "2026-12-29T00:35:00Z",
+        "source": "Reuters (via Investing.com)"
+      }
+    ],
     "2026-12-28": [
       {
         "headline": "Dow Sheds 241 Points as Cuba Strike Weighs",
