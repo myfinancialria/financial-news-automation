@@ -80,6 +80,19 @@
         "source": "Bloomberg / Yahoo Finance",
         "posted_at": "2026-12-29T18:35:00Z",
         "hash": "76983a37ad0f3d6552cfce5fd2a4f1578a72c573043ba80bfe94aef2a710ce73"
+      },
+      {
+        "headline": "S&P 500 Flashes Death Cross as Micron Leads Chip Slide",
+        "source": "Yahoo Finance / StockTitan (Reuters-sourced data)",
+        "posted_at": "2026-12-29T21:35:00Z",
+        "hash": "94942d3e6db7f2ed29c8ad7ec06848403c2cfd92877bb648bebf36428e045991",
+        "note": "New angle distinct from Dec 16's Nasdaq-100 death cross: this is the S&P 500's own 50-day/200-day death cross, first since April 2025, tied to a fresh Micron-led chip selloff (SMH -1.70%, Micron -4.54%) and a weak 7-year Treasury auction"
+      },
+      {
+        "headline": "Moderna Wins Patent Appeal, Arbutus Shares Plunge 18%",
+        "source": "StockTitan (Court Filing-sourced)",
+        "posted_at": "2026-12-29T21:35:00Z",
+        "hash": "607ec59247feb0a54b2fcb3a4ca4a9afabf4a2c75a210352ce56d5dcf4fab59c"
       }
     ],
     "2026-12-28": [
