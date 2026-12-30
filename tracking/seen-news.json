@@ -1,6 +1,21 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-30": [
+      {
+        "headline": "Fed Minutes Due Today as Hawkish Tilt Builds",
+        "hash": "d31a16d3cee1c3f3135ea904d37225aa640a420de160a48e7e809213e7c3cd6a",
+        "posted_at": "2026-12-30T00:35:00Z",
+        "source": "CNBC (Markets Live Blog)",
+        "note": "New angle on the running Fed-minutes thread (updated 2026-12-29T03:35Z 'Fed Hike Odds for January Jump to 85%'): frames the minutes as due TODAY at 2pm ET/19:00GMT, adds NewEdge Wealth's Cameron Dawson flagging the 2-yr yield near 4.86% as a hawkish signal and TIPS yields at 3-5 week highs"
+      },
+      {
+        "headline": "K-Pop Stocks Surge as Kospi Slides on Cuba",
+        "hash": "8006d33f776053ac8c4ea0316d7daff14b75ecc21a6516d079726f0693c53912",
+        "posted_at": "2026-12-30T00:35:00Z",
+        "source": "CNBC (Markets Live Blog)"
+      }
+    ],
     "2026-12-29": [
       {
         "headline": "SK Hynix Faces China License Cliff at Dalian",
