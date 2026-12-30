@@ -52,6 +52,19 @@
         "hash": "934dbc9a98218d243ff277806eebb8cafebf4bff983c510313a513739582f828",
         "posted_at": "2026-12-30T12:35:00Z",
         "source": "PBS NewsHour"
+      },
+      {
+        "headline": "Cybersecurity Stocks Rally Again on Google Breach",
+        "hash": "0d3841d81217553b65cfffb72aed683fd1f2f2a43ad28f1e96222db9eb49d5d7",
+        "posted_at": "2026-12-30T15:35:00Z",
+        "source": "CNBC / StockTitan",
+        "note": "New angle on the still-developing Alphabet/Gemini breach story (Google disclosed it 2026-12-29): covers the second-day market reaction with fresh intraday figures (Okta/SentinelOne +4%, CrowdStrike/Palo Alto +3.2%, CIBR ETF +3.7%) not previously tracked"
+      },
+      {
+        "headline": "J&J Advances $5.5B Talc Settlement Covering 76,000 Claims",
+        "hash": "279d05e826d8b1ef8a4fedff0faa54f3a8600c3de108dfa86158a2fd93111786",
+        "posted_at": "2026-12-30T15:35:00Z",
+        "source": "Reuters (via Yahoo Finance/Claims Journal)"
       }
     ],
     "2026-12-29": [
