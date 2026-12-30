@@ -14,6 +14,19 @@
         "hash": "8006d33f776053ac8c4ea0316d7daff14b75ecc21a6516d079726f0693c53912",
         "posted_at": "2026-12-30T00:35:00Z",
         "source": "CNBC (Markets Live Blog)"
+      },
+      {
+        "headline": "Maybank Breach Spurs Asia-Wide Bank Cyber Alert",
+        "hash": "3da5a6be2481e5a3ca4a232115b2d124fb0a447e08d4a2c82f2d4cb697d2ac96",
+        "posted_at": "2026-12-30T06:35:00Z",
+        "source": "CNBC / SCMP / The Edge Malaysia",
+        "note": "New, distinct incident not previously tracked (general cyber-defense spend was covered 2026-12-28 'Banks Pour Billions Into AI-Era Cyber Defense' and the attack-tooling angle 2026-12-20 'Chinese AI Hacking Tool Fuels Bank Cyberattack Surge'): this story names the specific Maybank Singapore breach with concrete victim/loss figures and the regional regulatory response (HKMA, Singapore's Cybersecurity Commissioner) it triggered"
+      },
+      {
+        "headline": "Nikkei, Kospi Cap Blockbuster Year as 2026 Ends",
+        "hash": "3c41892f78d114d31b9cf2710b7ec82575bd5e9ac46642ef4bf236e5ac70b5b1",
+        "posted_at": "2026-12-30T06:35:00Z",
+        "source": "TradingEconomics / CNBC Indonesia"
       }
     ],
     "2026-12-29": [
