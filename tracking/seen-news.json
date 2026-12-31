@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2026-12-31": [
+      {
+        "headline": "SpaceX Cut Off From Anthropic Over Grok Training",
+        "hash": "ec8ff3ef48d1dd3e2ee2afa7327267bca0840a84fa3b02e5918193f1dc9dd147",
+        "posted_at": "2026-12-31T00:35:00Z",
+        "source": "CNBC (Markets Live Blog, citing The New York Times)"
+      },
+      {
+        "headline": "Apple's iPhone Memory Costs Surge on Samsung Hike",
+        "hash": "520b1116dbd65acfa8b247414e367df4570f801970c8ee8778ec8e980eca0126",
+        "posted_at": "2026-12-31T00:35:00Z",
+        "source": "CNBC (Markets Live Blog, citing Seoul Economic Daily)"
+      }
+    ],
     "2026-12-30": [
       {
         "headline": "Fed Minutes Due Today as Hawkish Tilt Builds",
