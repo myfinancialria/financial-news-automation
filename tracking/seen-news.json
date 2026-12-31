@@ -3,6 +3,20 @@
   "news_archive": {
     "2026-12-31": [
       {
+        "headline": "Wall Street Closes Out 2026 on 4th Straight Losing Day",
+        "hash": "44903d68a576967560443440255f97d950ac77623b0bb72e18dc21c6202e8922",
+        "posted_at": "2026-12-31T21:35:00Z",
+        "source": "CNBC (Markets Live Blog)",
+        "note": "Resolves the day's running Iran/Fed-minutes threads (15:35Z, 18:35Z) with the actual confirmed final close of 2026: Dow 49,520.78 (-0.88%), S&P 7,265.61 (-0.9%), Nasdaq 24,493.17 (-0.96%), a 4th straight losing session, plus new detail on Goldman's Fed call (one more Jan hike, first cut in Nov) and JPMorgan's Q4 GDP slowdown forecast (~2% from 4.3%)"
+      },
+      {
+        "headline": "Datadog Hack Hits Cybersecurity, AI Stocks",
+        "hash": "d2f204faab9cbaa35f6bc1e369995dcb3cbdab7811099359f844f556191b9e73",
+        "posted_at": "2026-12-31T21:35:00Z",
+        "source": "CNBC (Markets Live Blog, citing The Information)",
+        "note": "New, distinct story not previously tracked today: The Information's report of an unauthorized breach of Datadog's systems hits cybersecurity names (BUG ETF -2%, Palo Alto -2%, Okta -3%) and AI infrastructure stocks harder (Anthropic -6%+, CoreWeave -4%, Bloom Energy -3%)"
+      },
+      {
         "headline": "Fed Minutes Signal More 2027 Rate Hikes",
         "hash": "5fa85bbb8d8a31819e90c41a1f6909d27855742b4bbdac7765672f9de282f10f",
         "posted_at": "2026-12-31T18:35:00Z",
