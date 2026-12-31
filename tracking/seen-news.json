@@ -13,6 +13,19 @@
         "hash": "520b1116dbd65acfa8b247414e367df4570f801970c8ee8778ec8e980eca0126",
         "posted_at": "2026-12-31T00:35:00Z",
         "source": "CNBC (Markets Live Blog, citing Seoul Economic Daily)"
+      },
+      {
+        "headline": "Stocks Dip, AI Doubts Cloud 2027 Outlook",
+        "hash": "a578c52eeb7aeb3499d922f3c819a7b2dc8919a6171c13f92873adce01a8fb47",
+        "posted_at": "2026-12-31T03:35:00Z",
+        "source": "Reuters (via Yahoo Finance)"
+      },
+      {
+        "headline": "Trump Signs Law Banning War-Death Prediction Bets",
+        "hash": "0ea88a7594fc84b23af0540602976dbacc86cce9c96b827baaa91a13e166b107",
+        "posted_at": "2026-12-31T03:35:00Z",
+        "source": "Axios / Yahoo Finance",
+        "note": "Signing itself occurred ~Dec 29-30 per Axios; White House confirmation/wire coverage surfaced within this run's news cycle and was not previously tracked"
       }
     ],
     "2026-12-30": [
