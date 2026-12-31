@@ -26,6 +26,18 @@
         "posted_at": "2026-12-31T03:35:00Z",
         "source": "Axios / Yahoo Finance",
         "note": "Signing itself occurred ~Dec 29-30 per Axios; White House confirmation/wire coverage surfaced within this run's news cycle and was not previously tracked"
+      },
+      {
+        "headline": "Oil Slides 3% as Crude Stockpiles Unexpectedly Swell",
+        "hash": "cac0ddcdbd53a24bfada1e75c8a43dbe6e72f2b13b439eaa6fcf06f46d4503ee",
+        "posted_at": "2026-12-31T06:35:00Z",
+        "source": "TheReader (Markets Desk)"
+      },
+      {
+        "headline": "Sensex, Nifty Open Higher on 2026's Last Day",
+        "hash": "1c7c04725c52c716978ddbd8333fbca1826050d5c13ee9cd1bc525199a25be17",
+        "posted_at": "2026-12-31T06:35:00Z",
+        "source": "News24 (India Markets Desk)"
       }
     ],
     "2026-12-30": [
