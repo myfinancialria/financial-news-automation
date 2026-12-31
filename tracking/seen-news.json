@@ -3,6 +3,20 @@
   "news_archive": {
     "2026-12-31": [
       {
+        "headline": "Trump Weighs New Iran Strikes as Stocks Close 2026",
+        "hash": "39159267850f4976afbaccbb7d8f69cabf9b9895dcfe0b34bc3e75f18e71299c",
+        "posted_at": "2026-12-31T15:35:00Z",
+        "source": "The Tribune (ANI), citing The New York Times / Bloomberg / Axios",
+        "note": "New angle on the running oil/Iran thread (12:35Z 'Oil Surges 6% on Fresh Iran Strike Fears'): confirms the actual US market close reaction (Dow -277.50/-0.56% to 49,685.01, S&P -0.46%, Nasdaq -0.58%) and adds substantial new political detail not previously tracked \u2014 Trump's Wednesday-evening national security meeting, Israel's new PM Gadi Eisenkot pushing a harder line, split advisers, and Iran FM Araqchi's 'ready for war' comment"
+      },
+      {
+        "headline": "Nifty Snaps Decade-Long Winning Streak in 2026",
+        "hash": "cce9c542daeed99d47136183ef641e30e2b895e9326abffdbb14595745b0056d",
+        "posted_at": "2026-12-31T15:35:00Z",
+        "source": "Zeebiz / Univest (Reuters-sourced data)",
+        "note": "Resolves the question raised at 09:35Z ('Asia Closes 2026: Japan, Korea Soar; India Falters' \u2014 Nifty 'needing a rally of more than 3%... to avoid closing 2026 in the red') and updates 06:35Z 'Sensex, Nifty Open Higher on 2026's Last Day': final-session gain was only +0.92%, confirming Nifty 50 closed 2026 down ~3.1% (25,309.90 vs 2025's 26,129.60), its first annual loss since 2015 and the end of a 10-year winning streak; new detail on sector performance (Pharma +37%, IT laggards Infosys -33%/Wipro -31%) and macro drivers (FII selling, weak rupee ~93/USD, 10Y yields >5%)"
+      },
+      {
         "headline": "SpaceX Cut Off From Anthropic Over Grok Training",
         "hash": "ec8ff3ef48d1dd3e2ee2afa7327267bca0840a84fa3b02e5918193f1dc9dd147",
         "posted_at": "2026-12-31T00:35:00Z",
