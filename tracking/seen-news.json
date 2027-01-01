@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2027-01-01": [
+      {
+        "headline": "2027 Kicks Off With Social Security, Tax Law Changes",
+        "hash": "0179906a080bfbe206d4d7a9c391e784df66f1343f731b33efaff351a101a7a3",
+        "posted_at": "2027-01-01T00:35:00Z",
+        "source": "Social Security Administration / Kiplinger (citing SSA, IRS Notice 2026-66)"
+      },
+      {
+        "headline": "Wall Street Eyes S&P 500 Near 8,500 in 2027",
+        "hash": "497b4ed1344d73f726b75d5fd58132bfebe3c61c5f6d31256f3106f72041c598",
+        "posted_at": "2027-01-01T00:35:00Z",
+        "source": "TKer by Sam Ro (via FinanceFeeds)"
+      }
+    ],
     "2026-12-31": [
       {
         "headline": "Wall Street Closes Out 2026 on 4th Straight Losing Day",
