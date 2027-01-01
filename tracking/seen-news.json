@@ -63,6 +63,20 @@
         "posted_at": "2027-01-01T12:35:00Z",
         "source": "Bloomberg (via Investing.com)",
         "note": "New angle distinct from the day's Iran-strike thread: OPEC+'s supply-side response, following its 2026-11-29 deferred-quota decision, as the cartel weighs releasing extra barrels to cool the Iran-driven price spike"
+      },
+      {
+        "headline": "Mystery Explosions Rock Iran, CENTCOM Denies Strikes",
+        "hash": "861c0c816f47aa07e480c8b2c8888619bc928e1c14c4af2ef20b7eb51d7aa94f",
+        "posted_at": "2027-01-01T18:38:00Z",
+        "source": "Euronews / Al Jazeera (via CENTCOM, Iranian state media)",
+        "note": "Updates/complicates the running Iran-strike thread (12:35Z 'Trump Orders Strikes on Iran, Oil Tops $95'): CENTCOM and Iranian state media both deny any US strikes occurred, reframing overnight explosions at Bandar Abbas, Qeshm and Isfahan as unconfirmed; Brent actually holds near $90, not $95, and new detail emerges on a sea-mine tanker hit and a planned regional security summit"
+      },
+      {
+        "headline": "Sensex, Nifty End First 2027 Session Lower",
+        "hash": "21473effbd32696332fae97497f57d06fe7d49f459ea2d28d70914d7436ac0a9",
+        "posted_at": "2027-01-01T18:38:00Z",
+        "source": "HDFC Sky / Outlook Money (NSE, BSE data)",
+        "note": "New angle not previously tracked today: the actual Indian market close reaction to the oil/Iran spike, with exact index levels (Sensex 82,154.55, Nifty 25,275.50), sector breadth (Auto/FMCG gainers, Oil & Gas/PSU Bank/Metal laggards) and VIX move"
       }
     ],
     "2026-12-31": [
