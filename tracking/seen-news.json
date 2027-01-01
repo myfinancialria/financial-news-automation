@@ -77,6 +77,20 @@
         "posted_at": "2027-01-01T18:38:00Z",
         "source": "HDFC Sky / Outlook Money (NSE, BSE data)",
         "note": "New angle not previously tracked today: the actual Indian market close reaction to the oil/Iran spike, with exact index levels (Sensex 82,154.55, Nifty 25,275.50), sector breadth (Auto/FMCG gainers, Oil & Gas/PSU Bank/Metal laggards) and VIX move"
+      },
+      {
+        "headline": "UK Pulls Iran Staff as Trump Weighs Strikes",
+        "hash": "3ab9f280c78263651fb1a8bcb484fc478d5826fe81d7b97e815b67ace0ce2dcb",
+        "posted_at": "2027-01-01T21:35:00Z",
+        "source": "CNBC",
+        "note": "Updates the running Iran thread (18:38Z 'Mystery Explosions Rock Iran, CENTCOM Denies Strikes'): the UK Foreign Office confirms it has withdrawn embassy staff from Tehran, publishing ~20:58Z, with new detail on Trump's planned Friday NSC meeting and fresh Kpler shipping-flow data"
+      },
+      {
+        "headline": "YES Bank Board Approves \u20b969,928-Crore SMBC Deal",
+        "hash": "b0f1a5c0d5c1b5a8a40b830e68a1441bf9bbc30fa8fc64817262ab5820e42baf",
+        "posted_at": "2027-01-01T21:35:00Z",
+        "source": "Reuters (via NiftyTrader/Business Standard)",
+        "note": "Concrete update to the running SMFG/Yes Bank thread (2026-12-28 'SMFG Moves to Seize Majority Stake in Yes Bank'): the board has now approved specific, binding terms - \u20b969,928 crore aggregate value, \u20b922.10/share issue and open-offer price, up to 74% potential SMBC stake - not previously tracked with these figures"
       }
     ],
     "2026-12-31": [
