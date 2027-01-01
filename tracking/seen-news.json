@@ -49,6 +49,20 @@
         "hash": "0159c7923941197c6a1515f10320c1175f259167fd43cb3998db9d43a7cffa22",
         "posted_at": "2027-01-01T09:35:00Z",
         "source": "CryptoTimes (CryptoQuant data)"
+      },
+      {
+        "headline": "Trump Orders Strikes on Iran, Oil Tops $95",
+        "hash": "f28d80646971bccbdefcf9eb6842a74407d6dc8ee186c12f48972172de214b2f",
+        "posted_at": "2027-01-01T12:35:00Z",
+        "source": "Reuters (via CNBC Markets Live Blog)",
+        "note": "Escalates the running Iran/Hormuz thread (09:35Z 'Oil Spikes 6% as Iran Tensions Escalate Into 2027', which reported Trump convening his NSC at Mar-a-Lago): strikes are now confirmed ordered, with oil extending to fresh highs (Brent >$95, WTI >$86) and Tehran threatening to close Hormuz entirely"
+      },
+      {
+        "headline": "OPEC+ Weighs Emergency Output Hike as Crude Surges",
+        "hash": "bfb7e12981c43102bd924850b88fc04d3fdd2b72fb21e54114b139a11df4db5c",
+        "posted_at": "2027-01-01T12:35:00Z",
+        "source": "Bloomberg (via Investing.com)",
+        "note": "New angle distinct from the day's Iran-strike thread: OPEC+'s supply-side response, following its 2026-11-29 deferred-quota decision, as the cartel weighs releasing extra barrels to cool the Iran-driven price spike"
       }
     ],
     "2026-12-31": [
