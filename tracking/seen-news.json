@@ -1,6 +1,20 @@
 {
   "description": "Tracks news headlines to prevent duplicates. Updated automatically by the automation.",
   "news_archive": {
+    "2027-01-02": [
+      {
+        "headline": "Iran Tanker Mine Strikes Rattle Hormuz Oil Flows",
+        "hash": "baf59993ba128b6652c1b520704a460b33fe829a073aca596ad133caa296b8ce",
+        "posted_at": "2027-01-02T00:35:00Z",
+        "source": "Gulf News (citing CENTCOM, Iran's IRGC, UKMTO)"
+      },
+      {
+        "headline": "US Crypto Crackdown Nets $475M From Iran",
+        "hash": "ea885187c4f6786dd689504e0cc07a44f0d6a9c5f75db85cb741046b96e46640",
+        "posted_at": "2027-01-02T00:35:00Z",
+        "source": "US Treasury / CENTCOM (via CryptoSlate, FinanceFeeds, Cointelegraph)"
+      }
+    ],
     "2027-01-01": [
       {
         "headline": "2027 Kicks Off With Social Security, Tax Law Changes",
